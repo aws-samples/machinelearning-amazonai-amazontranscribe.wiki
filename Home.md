@@ -69,7 +69,7 @@ Perform following steps to build the application jar for sample code using maven
 
 1. A successful completion of build should result in target directory in your project with SNAPSHOT jars and other resources. Content of the target directory should look like below:
 
-  [ ](https://github.com/aws-samples/machinelearning-amazonai-amazontranscribe/blob/main/myApp/images/Verify-Build.png)
+  ![](https://github.com/aws-samples/machinelearning-amazonai-amazontranscribe/blob/main/myApp/images/Verify-Build.png)
 
 ## Step 4. Run the application
 Option 1: To run the application jar built using instructions provided in above sections.
@@ -87,8 +87,8 @@ Option 2: To run application jar provided in this project.
 
 Console output like below indicates a successful launch of the app. 
 
-  [ ](https://github.com/aws-samples/machinelearning-amazonai-amazontranscribe/blob/main/myApp/images/Verify-Launch.png)
+  ![](https://github.com/aws-samples/machinelearning-amazonai-amazontranscribe/blob/main/myApp/images/Verify-Launch.png)
 
 Start speaking to your mic and see the transcribed output displaying on the same console. For e.g. console output for audio “Hello, welcome to Amazon Transcribe” should look like
 
-  [.](https://github.com/aws-samples/machinelearning-amazonai-amazontranscribe/blob/main/myApp/images/Test-Run.png)
+  ![](https://github.com/aws-samples/machinelearning-amazonai-amazontranscribe/blob/main/myApp/images/Test-Run.png)
