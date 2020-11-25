@@ -21,7 +21,7 @@ Tooling and technologies used to realize the solution are:
 Below are the steps to follow to build and run the provided sample app. 
 
 # Deployment Steps
-There are four main steps in launching this application from scratch. Follow all the instructions as outlined, if you want to setup and build the application locally yourself. As an alternate, you can run the provided compiled app jar file by completing steps under sections “Step 1” and Step 4” below. 
+There are four main steps in launching this application from scratch. Follow all the instructions as outlined, if you want to setup and build the application locally yourself. As an alternate, you can run the provided compiled app jar file by only completing sections “Step 1” and Step 4”. 
  
 ## Step 1. Prepare an AWS Account and Environment
 1. Install AWS CLI : Follow installation steps outlined [here](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html).
