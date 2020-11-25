@@ -8,7 +8,7 @@ Amazon Transcribe is an AI service offering part of AWS AIML stack that automati
 
 The supplied sample code can be used as-is or adjusted such that it can be part of your Java code. Regardless of where the app is deployed (i.e., whether on-prem server, your local workstation, AWS environment or other Cloud), as long as the app has network path open to invoke Amazon Transcribe service, the code should function as expected. 
 
-The solution contains following key resources:
+**The solution contains following key resources:**
 1. **App.java** under package com.example.myapp. This is the java program that takes stream of your audio data from your computer's microphone, transcribes streaming audio to text in near real-time. The transcription is returned progressively to the app, and transcribed segments are printed on your computer’s standard output, with each response containing more transcribed speech until the entire segment is transcribed. Click [here](https://github.com/aws-samples/machinelearning-amazonai-amazontranscribe/blob/main/myApp/src/main/java/com/example/myapp/App.java) to navigate to the file.
 1. **pom.xml** under the project root is the sample pom file to mavenize and build the java application jar with all of its dependencies. Click [here](https://github.com/aws-samples/machinelearning-amazonai-amazontranscribe/blob/main/myApp/pom.xml) to navigate the file.  
 1. **myapp-1.0-SNAPSHOT-jar-with-dependencies.jar** under the project “target” is compiled app that can be run to see the app in action without performing section “Step 2” and “Step 3” of the “Deployment Steps” section below. Click [here](https://github.com/aws-samples/machinelearning-amazonai-amazontranscribe/blob/main/myApp/myapp-1.0-SNAPSHOT-jar-with-dependencies.jar) to navigate to the file.
@@ -24,19 +24,19 @@ Below are the steps to follow to build and run the provided sample app.
 There are four main steps in launching this application from scratch. Follow all the instructions as outlined, if you want to setup and build the application locally yourself. As an alternate, you prefer to run the provided compiled app jar file, then skip steps under sections “Step 2” and Step 3” below. 
  
 ## Step 1. Prepare an AWS Account and Environment
-1. Install AWS CLI : Follow installation steps outlined Click [here](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html).
-1. Follow the instruction outlined under section Click [Step 1: Set up for this tutorial](https://docs.aws.amazon.com/sdk-for-java/latest/developer-guide/get-started.html#get-started-setup) 
+1. Install AWS CLI : Follow installation steps outlined [here](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html).
+1. Follow the instruction outlined under section [Step 1: Set up for this tutorial](https://docs.aws.amazon.com/sdk-for-java/latest/developer-guide/get-started.html#get-started-setup) 
 
 Note – Only complete the instructions under “Step 1: Set up for this tutorial”. The instructions under other sections at above link are not applicable to this project. 
 
 If you created a new AWS account, be sure you’ve signed up for the AWS S3 and Amazon Transcribe services.
 
-1. Perform below to attach additional policies to IAM user “TestSDK” created in previous step:
+3. Perform below to attach additional policies to IAM user “TestSDK” created in previous step:
 > 1. Go to the IAM user “TestSDK”.
 > 1. Under Set permissions, select Attach existing policies directly.
 > 1. In the list of policies, select the checkbox for the AmazonTranscribeFullAccess policy. Choose Next: Tags.
 > 1. Choose Next: Review. Then choose Add Permissions.
-2. Run aws configure command to set the credentials for “TestSDK” user, and
+4. Run aws configure command to set the credentials for “TestSDK” user, and
 > 1. Set “AWS Access Key ID” and “AWS Secret Access Key” to the value from credential file for “TestSDK” user (i.e., the file saved in step # 2 above).
 > 1. Set “Default region name” to “us-west-2” 
   
@@ -47,10 +47,12 @@ To create the project for this app, you first create a Maven project. Next, you 
 1. Create the Maven project
 > 1. Open a terminal or command prompt window and navigate to a directory of your choice, for example, your Desktop or Home folder. 
 > 1. Use the following command to create a new directory called myapp with a project configuration file (pom.xml) and a basic Java class. 
+
 mvn -B archetype:generate \
   -DarchetypeGroupId=org.apache.maven.archetypes \
   -DgroupId=com.example.myapp \
   -DartifactId=myapp
+
 2. Configure your project for dependencies 
 > 1. Replace pom.xml file in the directory myapp that you created in the previous procedure, with [pom.xml](https://github.com/aws-samples/machinelearning-amazonai-amazontranscribe/blob/main/myApp/pom.xml) file. 
 
@@ -85,10 +87,10 @@ Option 2: To run application jar provided in this project.
 
    java -jar myapp-1.0-SNAPSHOT-jar-with-dependencies.jar
 
-Console output like below indicates a successful launch of the app. 
+_Console output like below indicates a successful launch of the app:_
 
   ![](https://github.com/aws-samples/machinelearning-amazonai-amazontranscribe/blob/main/myApp/images/Verify-Launch.png)
 
-Start speaking to your mic and see the transcribed output displaying on the same console. For e.g. console output for audio “hmm Hello, welcome to Amazon Transcribe” should look like
+_Start speaking to your mic and see the transcribed output displaying on the same console. For e.g. console output for audio “hmm Hello, welcome to Amazon Transcribe” should look like:_
 
   ![](https://github.com/aws-samples/machinelearning-amazonai-amazontranscribe/blob/main/myApp/images/Test-Run.png)
