@@ -36,7 +36,7 @@ If you created a new AWS account, be sure you’ve signed up for the AWS S3 and 
 > 1. Under Set permissions, select Attach existing policies directly.
 > 1. In the list of policies, select the checkbox for the AmazonTranscribeFullAccess policy. Choose Next: Tags.
 > 1. Choose Next: Review. Then choose Add Permissions.
-1. Run aws configure command to set the credentials for “TestSDK” user, and
+2. Run aws configure command to set the credentials for “TestSDK” user, and
 > 1. Set “AWS Access Key ID” and “AWS Secret Access Key” to the value from credential file for “TestSDK” user (i.e., the file saved in step # 2 above).
 > 1. Set “Default region name” to “us-west-2” 
   
@@ -51,12 +51,12 @@ mvn -B archetype:generate \
   -DarchetypeGroupId=org.apache.maven.archetypes \
   -DgroupId=com.example.myapp \
   -DartifactId=myapp
-1. Configure your project for dependencies 
+2. Configure your project for dependencies 
 > 1. Replace pom.xml file in the directory myapp that you created in the previous procedure, with [pom.xml](https://github.com/aws-samples/machinelearning-amazonai-amazontranscribe/blob/main/myApp/pom.xml) file. 
 
 Notice that the dependencyManagement section in the file contains a dependency to the AWS SDK for Java and the dependencies section has a dependency for Amazon Transcribe streaming and S3. The Apache Maven Compiler Plugin is configured in the build section to use Java 1.8.
 
-1. Update project to use sample java code
+3. Update project to use sample java code
 > 1. In your project folder myapp, navigate to the directory src/main/java/com/example/myapp. 
 > 1. Replace the existing App.java file with this [App.java](https://github.com/aws-samples/machinelearning-amazonai-amazontranscribe/blob/main/myApp/src/main/java/com/example/myapp/App.java) file. 
 
@@ -89,6 +89,6 @@ Console output like below indicates a successful launch of the app.
 
   ![](https://github.com/aws-samples/machinelearning-amazonai-amazontranscribe/blob/main/myApp/images/Verify-Launch.png)
 
-Start speaking to your mic and see the transcribed output displaying on the same console. For e.g. console output for audio “Hello, welcome to Amazon Transcribe” should look like
+Start speaking to your mic and see the transcribed output displaying on the same console. For e.g. console output for audio “hmm Hello, welcome to Amazon Transcribe” should look like
 
   ![](https://github.com/aws-samples/machinelearning-amazonai-amazontranscribe/blob/main/myApp/images/Test-Run.png)
