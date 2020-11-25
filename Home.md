@@ -91,6 +91,6 @@ _Console output like below indicates a successful launch of the app:_
 
   ![](https://github.com/aws-samples/machinelearning-amazonai-amazontranscribe/blob/main/myApp/images/Verify-Launch.png)
 
-_Start speaking to your mic and see the transcribed output displaying on the same console. For e.g. console output for audio “hmm Hello, welcome to Amazon Transcribe” should look like:_
+_Start speaking to your mic and see the transcribed output displaying on the same console. For e.g. console output for audio “Mm hmm Hello, welcome to Amazon Transcribe” should look like:_
 
   ![](https://github.com/aws-samples/machinelearning-amazonai-amazontranscribe/blob/main/myApp/images/Test-Run.png)
