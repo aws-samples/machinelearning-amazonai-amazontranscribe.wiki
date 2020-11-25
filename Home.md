@@ -7,6 +7,7 @@ This open-source project is meant to serve the following purpose:
 Amazon Transcribe is an AI service offering part of AWS AIML stack that automatically converts speech to text and supports variety of languages. For details, refer AWS documentation @ Click [here](https://docs.aws.amazon.com/transcribe/latest/dg/what-is-transcribe.html)
 
 The supplied sample code can be used as-is or adjusted such that it can be part of your Java code. Regardless of where the app is deployed (i.e., whether on-prem server, your local workstation, AWS environment or other Cloud), as long as the app has network path open to invoke Amazon Transcribe service, the code should function as expected. 
+
 The solution contains following key resources:
 1.	App.java under package com.example.myapp. This is the java program that takes stream of your audio data from your computer's microphone, transcribes streaming audio to text in near real-time. The transcription is returned progressively to the app, and transcribed segments are printed on your computer’s standard output, with each response containing more transcribed speech until the entire segment is transcribed. Click here to download the file.
 2.	pom.xml under the project root is the sample pom file to mavenize and build the java application jar with all of its dependencies.  Click here to download the file.  
