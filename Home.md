@@ -25,9 +25,9 @@ There are four main steps in launching this application from scratch. Follow all
  
 ## Step 1. Prepare an AWS Account and Environment
 1. Install AWS CLI : Follow installation steps outlined [here](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html).
-1. Follow the instruction outlined under section [Step 1: Set up for this tutorial](https://docs.aws.amazon.com/sdk-for-java/latest/developer-guide/get-started.html#get-started-setup) to setup AWS Account and IAM User.
+1. Follow the instructions outlined under section [Step 1: Set up for this tutorial](https://docs.aws.amazon.com/sdk-for-java/latest/developer-guide/get-started.html#get-started-setup) to setup AWS Account and IAM User.
 
-Note – Only complete the instructions under “Step 1: Set up for this tutorial”. The instructions under other sections at above link are not applicable to this project. 
+Note – Only complete “Step 1: Set up for this tutorial”. Other sections following it do not applicable to this project. 
 
 If you created a new AWS account, be sure you’ve signed up for the AWS S3 and Amazon Transcribe services.
 
