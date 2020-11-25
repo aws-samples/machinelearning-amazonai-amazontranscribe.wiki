@@ -1,5 +1,5 @@
 # Overview
-This open-source project is meant to serve the following purpose:
+This open-source project is meant to serve following purpose:
 1. A working sample to demonstrate real-time transcription capability of Amazon Transcribe with Java based applications.
 1. A reference code to help with the design and Transcribe WebSocket APIs required to integrate your Java application code with Amazon Transcribe for real-time transcription. 
 1. A step-by-step guide to Mavenize your java project and automate the build.
