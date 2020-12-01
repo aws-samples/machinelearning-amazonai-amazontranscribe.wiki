@@ -45,26 +45,26 @@ For details on instructions, refer documentation [here](https://docs.aws.amazon.
 ## Step 2. Create the project with sample java app
 To create the project for this app, you first create a Maven project. Next, you configure your project with a dependency on AWS SDK for Java and for any AWS service you use, for example Amazon Transcribe Streaming, S3 etc. Then you configure the Maven compiler to use Java 1.8.
 1. Create the Maven project
-> 1. Open a terminal or command prompt window and navigate to a directory of your choice, for example, your Desktop or Home folder. 
-> 1. Use the following command to create a new directory called myapp with a project configuration file (pom.xml) and a basic Java class. 
+> 1. Open a terminal or command prompt window and navigate to a directory of your choice to create maven project, for example, your Desktop or Home folder etc. 
+> 2. Use the following command to create a new directory called "myapp":
 
-mvn -B archetype:generate \
-  -DarchetypeGroupId=org.apache.maven.archetypes \
-  -DgroupId=com.example.myapp \
-  -DartifactId=myapp
+mvn -B archetype:generate -DarchetypeGroupId=org.apache.maven.archetypes -DgroupId=com.example.myapp -DartifactId=myapp
+
+> 3. Verify that a directory "myapp" is created with a project configuration file (pom.xml) and "src" directory containing basic Java class.
 
 2. Configure your project for dependencies 
-> 1. Replace pom.xml file in the directory myapp that you created in the previous procedure, with [pom.xml](https://github.com/aws-samples/machinelearning-amazonai-amazontranscribe/blob/main/myApp/pom.xml) file. 
+> 1. cd myapp
+> 2. Replace pom.xml file in the directory "myapp" that you created in the previous procedure, with [pom.xml](https://github.com/aws-samples/machinelearning-amazonai-amazontranscribe/blob/main/myApp/pom.xml) file. 
 
 Notice that the dependencyManagement section in the file contains a dependency to the AWS SDK for Java and the dependencies section has a dependency for Amazon Transcribe streaming and S3. The Apache Maven Compiler Plugin is configured in the build section to use Java 1.8.
 
 3. Update project to use sample java code
-> 1. In your project folder myapp, navigate to the directory src/main/java/com/example/myapp. 
-> 1. Replace the existing App.java file with this [App.java](https://github.com/aws-samples/machinelearning-amazonai-amazontranscribe/blob/main/myApp/src/main/java/com/example/myapp/App.java) file. 
+> 1. In your project folder "myapp", navigate to the directory src/main/java/com/example/myapp. 
+> 1. Replace the existing "App.java" file with this [App.java](https://github.com/aws-samples/machinelearning-amazonai-amazontranscribe/blob/main/myApp/src/main/java/com/example/myapp/App.java) file. 
 
 ## Step 3. Build the application
 Perform following steps to build the application jar for sample code using maven project created above: 
-1. Open a terminal or command prompt window and navigate to your project directory myapp. 
+1. On the terminal or command prompt window, navigate to your project directory "myapp". 
 1. Use the following command to build your project:
  
    mvn package
